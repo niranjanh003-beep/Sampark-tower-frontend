@@ -1,50 +1,210 @@
-# Welcome to your Expo app 👋
+Here is a **clean, professional `README.md`** you can place in your repository.
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+---
 
-## Get started
+# Sampark Farm Automation App 🌱
 
-1. Install dependencies
+Sampark is a **mobile application for smart farm monitoring and irrigation control**.
+It helps farmers manage farm setup, control water pumps, receive alerts, and monitor farm activity from their mobile device.
 
-   ```bash
-   npm install
-   ```
+Built using **React Native with Expo Router**, the app provides a structured onboarding process for farmers and an intuitive dashboard to manage irrigation systems.
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+# Features
 
-In the output, you'll find options to open the app in a
+### 1. User Authentication
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+* User **Signup and Login**
+* Secure authentication flow
+* Account creation success confirmation
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### 2. Farm Setup Wizard
 
-## Get a fresh project
+A guided **multi-step farm configuration system**:
 
-When you're ready, run:
+* Step 1 – Farm details
+* Step 2 – Field information
+* Step 3 – Device configuration
+* Step 4 – Irrigation settings
+* Step 5 – Crop details
+* Step 6 – Scheduling preferences
+* Step 7 – Final review
 
-```bash
-npm run reset-project
+At the end, users get a **summary of the configured farm**.
+
+### 3. Pump Control
+
+Allows farmers to:
+
+* Turn irrigation pumps **ON / OFF**
+* Monitor pump status
+* Control irrigation remotely
+
+### 4. Alerts System
+
+Farmers receive alerts related to:
+
+* Pump activity
+* Irrigation cycles
+* System notifications
+* Device updates
+
+### 5. Dashboard
+
+The home screen provides quick access to:
+
+* Farm overview
+* Pump control
+* Alerts
+* Settings
+* Profile
+
+### 6. Profile Management
+
+Users can manage:
+
+* Personal details
+* Farm information
+* App preferences
+
+---
+
+# Tech Stack
+
+| Technology       | Purpose                |
+| ---------------- | ---------------------- |
+| React Native     | Mobile app development |
+| Expo             | Development platform   |
+| Expo Router      | File-based navigation  |
+| TypeScript       | Type safety            |
+| React Navigation | Screen navigation      |
+| Async Storage    | Local data storage     |
+
+---
+
+# Project Structure
+
+```
+sampark-app
+│
+├── app
+│   ├── auth
+│   │   ├── login.tsx
+│   │   └── signup.tsx
+│   │
+│   ├── farm-setup
+│   │   ├── step1.tsx
+│   │   ├── step2.tsx
+│   │   ├── step3.tsx
+│   │   ├── step4.tsx
+│   │   ├── step5.tsx
+│   │   ├── step6.tsx
+│   │   ├── step7.tsx
+│   │   └── summary.tsx
+│   │
+│   ├── tabs
+│   │   ├── HomeScreen.tsx
+│   │   ├── AlertsScreen.tsx
+│   │   ├── PumpControlScreen.tsx
+│   │   ├── ProfileScreen.tsx
+│   │   └── Settingscreen.tsx
+│   │
+│   ├── welcome.tsx
+│   └── index.tsx
+│
+├── assets
+│   └── images
+│
+├── styles
+│   ├── colors.ts
+│   ├── devicesStyles.ts
+│   └── signupStyles.ts
+│
+├── package.json
+└── README.md
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+# Installation
 
-To learn more about developing your project with Expo, look at the following resources:
+### 1. Clone the repository
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+git clone https://github.com/yourusername/sampark-app.git
+cd sampark-app
+```
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+### 2. Install dependencies
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+npm install
+```
+
+or
+
+```bash
+yarn install
+```
+
+---
+
+### 3. Start the development server
+
+```bash
+npm start
+```
+
+---
+
+### 4. Run the application
+
+Android:
+
+```bash
+npm run android
+```
+
+iOS:
+
+```bash
+npm run ios
+```
+
+Web:
+
+```bash
+npm run web
+```
+
+---
+
+# Development Tools
+
+* Expo CLI
+* VS Code
+* Android Studio / Xcode
+* Node.js
+
+---
+
+# Future Improvements
+
+* IoT device integration
+* Real-time sensor monitoring
+* Weather-based irrigation recommendations
+* Cloud database integration
+* Analytics dashboard for crop performance
+
+---
+
+# License
+
+This project is licensed under the **MIT License**.
+
+---
+
+If you want, I can also create a **much more attractive GitHub README (with badges, screenshots, feature icons, and deployment instructions)** which will make your repository look **10× more professional**.
